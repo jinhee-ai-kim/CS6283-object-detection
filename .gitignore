@@ -1,0 +1,24 @@
+# Data
+data/
+
+# Faster R-CNN checkpoints 
+checkpoints/*_resume.pth
+checkpoints/fasterrcnn_no_aug_best.pth
+
+# YOLO training noise 
+results/yolo_full_aug/train_batch*.jpg
+results/yolo_full_aug/val_batch*.jpg
+results/yolo_full_aug/labels.jpg
+
+# Pretrained base models 
+notebooks/*.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/

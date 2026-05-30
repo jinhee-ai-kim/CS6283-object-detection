@@ -1,0 +1,29 @@
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.16.0
+
+# Object detection models
+ultralytics>=8.0.0
+
+# OpenCV headless (no libGL/libgthread system dependency on Linux)
+opencv-python-headless>=4.6.0
+
+# XAI / GradCAM
+grad-cam>=1.5.0
+
+# Evaluation metrics
+torchmetrics>=1.0.0
+pycocotools>=2.0.0
+
+# Streamlit demo
+streamlit>=1.30.0
+
+# Data processing & visualisation
+Pillow>=9.0.0
+matplotlib>=3.5.0
+numpy>=1.22.0
+pandas>=1.4.0
+seaborn>=0.12.0
+
+# Jupyter
+ipykernel
